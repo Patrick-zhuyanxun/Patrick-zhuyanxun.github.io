@@ -105,8 +105,8 @@ export const journey = [
     typeEn: "INTERNSHIP",
     titleZh: "工業技術研究院｜AMR 機器人整合",
     titleEn: "ITRI | AMR robotics integration",
-    descriptionZh: "支援兩項物流機器人實作：開發 RGB-D 紙箱辨識，並參與整合棧板定位與 ROS 2／MoveIt Task Constructor 搬運規劃；以 2D LiDAR 與 SLAM Toolbox 建立 AMR 佔據格地圖，排查掃描與座標轉換的對齊。搬運已進行分項測試，AMR 目前以建圖與整合驗證為主。",
-    descriptionEn: "Contributed to two logistics robotics projects: developed RGB-D carton detection and helped integrate pallet localization with ROS 2 and MoveIt Task Constructor planning; built AMR occupancy-grid maps with 2D LiDAR and SLAM Toolbox and diagnosed scan-to-frame alignment. The handling work reached component testing, while the AMR work focused on mapping and integration.",
+    descriptionZh: "開發輸送帶上的 RGB-D 紙箱辨識，利用已知箱型尺寸區分相鄰紙箱；協作整合棧板定位與 ROS 2／MoveIt Task Constructor 搬運規劃，並進行實機分項測試。",
+    descriptionEn: "Developed RGB-D carton detection for a conveyor workcell, using known box dimensions to separate adjacent cartons. Helped integrate pallet localization with ROS 2 and MoveIt Task Constructor motion planning and ran component-level hardware tests.",
     type: "experience"
   },
   {
