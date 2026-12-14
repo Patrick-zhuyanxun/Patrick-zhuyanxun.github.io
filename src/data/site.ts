@@ -105,8 +105,8 @@ export const journey = [
     typeEn: "INTERNSHIP",
     titleZh: "工業技術研究院｜AMR 機器人整合",
     titleEn: "ITRI | AMR robotics integration",
-    descriptionZh: "於服務科技中心物流運送部門擔任約聘實習生，支援自主移動機器人（AMR）整合相關工作。",
-    descriptionEn: "Contract intern in the Service Systems Technology Center, supporting autonomous mobile robot (AMR) integration work for logistics and transportation applications.",
+    descriptionZh: "支援兩項物流機器人實作：開發 RGB-D 紙箱辨識，並參與整合棧板定位與 ROS 2／MoveIt Task Constructor 搬運規劃；以 2D LiDAR 與 SLAM Toolbox 建立 AMR 佔據格地圖，排查掃描與座標轉換的對齊。搬運已進行分項測試，AMR 目前以建圖與整合驗證為主。",
+    descriptionEn: "Contributed to two logistics robotics projects: developed RGB-D carton detection and helped integrate pallet localization with ROS 2 and MoveIt Task Constructor planning; built AMR occupancy-grid maps with 2D LiDAR and SLAM Toolbox and diagnosed scan-to-frame alignment. The handling work reached component testing, while the AMR work focused on mapping and integration.",
     type: "experience"
   },
   {
